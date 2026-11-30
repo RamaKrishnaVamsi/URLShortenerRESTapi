@@ -8,7 +8,6 @@ import {
   Settings, 
   LogOut, 
   Menu, 
-  X,
   Link as LinkIcon,
   Sun,
   Moon
