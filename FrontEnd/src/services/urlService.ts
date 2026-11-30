@@ -31,7 +31,7 @@ const mapBackendUrlToUrlItem = (backendUrl: any): UrlItem => {
   };
 };
 
-export const createShortUrl = async (originalUrl: string, customCode?: string, expiresAt?: string): Promise<UrlItem> => {
+export const createShortUrl = async (originalUrl: string): Promise<UrlItem> => {
   const response = await api.post('/url', { originalUrl });
   if (response.data.success) {
      return {
