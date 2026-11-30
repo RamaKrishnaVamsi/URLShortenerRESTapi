@@ -6,7 +6,7 @@ const cors = require('cors');
 app.use(cors({
     origin: ["http://localhost:5173",
             'https://urlshortenerrestapi-1.onrender.com'
-            ]
+            ],
     credentials: true,
     allowedHeaders: ["Content-Type", "Authorization"],
 }));
