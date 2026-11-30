@@ -32,7 +32,7 @@ export default function DashboardPage() {
 
     setIsCreating(true);
     try {
-      await createShortUrl(newUrl, customCode);
+      await createShortUrl(newUrl);
       toast.success('Link shortened successfully!');
       setNewUrl('');
       setCustomCode('');
