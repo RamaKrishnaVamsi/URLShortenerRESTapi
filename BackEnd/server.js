@@ -32,3 +32,8 @@ app.get("/:shortCode", redirectUrl);
 require("./config/db.js");
 
 const port = 7000;
+const PORT = process.env.PORT || port;
+
+app.listen(PORT, "0.0.0.0", () => {
+    console.log(`Server running on port ${PORT}`);
+});
