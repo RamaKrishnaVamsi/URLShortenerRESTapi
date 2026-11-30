@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Base Axios instance
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL,
+  baseURL: "https://urlshortenerrestapi-backend-yms7.onrender.com",
   headers: {
     "Content-Type": "application/json",
   },
