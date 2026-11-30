@@ -11,7 +11,7 @@ export interface UrlItem {
   clicks: number;
 }
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://urlshortenerrestapi-backend-yms7.onrender.com';
+const API_BASE_URL = 'https://urlshortenerrestapi-backend-yms7.onrender.com';
 // The short URL should point to the root of the backend where redirection happens
 const BACKEND_URL = API_BASE_URL.replace('/api', '');
 
