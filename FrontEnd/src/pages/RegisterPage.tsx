@@ -67,7 +67,7 @@ export default function RegisterPage() {
               <Input
                 label="Password"
                 type="password"
-                placeholder="••••••••"
+                placeholder="1234••••"
                 {...register('password', { required: 'Password is required', minLength: { value: 6, message: 'Password must be at least 6 characters' } })}
                 error={errors.password?.message as string}
               />
