@@ -40,7 +40,5 @@ exports.validate = (req , res,next) => {
             errors : error.array()
         });
     }
-
     next();
-
 };

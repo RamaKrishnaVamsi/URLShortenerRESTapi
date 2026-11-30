@@ -3,7 +3,7 @@ const router = express.Router();
 const authController = require('../controllers/authController.js');
 const auth = require('../middleware/auth.js');
 
-const {registerValidation , loginValidation , urlValidation ,validate} = require('../middleware/validation.js')
+const {registerValidation , loginValidation ,validate} = require('../middleware/validation.js')
 
 
 router.post('/register',registerValidation , validate , authController.register);

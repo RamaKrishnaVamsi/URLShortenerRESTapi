@@ -34,7 +34,7 @@ exports.register = async (req , res) =>{
             }
         });
     }catch(err){
-        console.log("Server Dengindi:-1")
+        console.log("Server gone:-1")
         console.log(err.message);
         res.status(500).json({message : err.message || "server error"})
     }
@@ -76,7 +76,7 @@ exports.login = async (req , res)=>{
         })
     }catch(err){
         console.log(err.message);
-        console.log("Server Dengindi 2");
+        console.log("Server gone 2");
         res.status(500).json({message : err.message || "server error"})
     }
 }
